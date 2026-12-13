@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @Thanakrit2
-- 👀 I’m interested in backend
-- 🌱 I’m currently learning pyhton
+- 👀 I’m interested in Microbiology
+- 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me leoasawasuwannakul@gmail.com
+- 📫 How to reach me shafiq605155@gmail.com
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: From Northern Thailand 
+- ⚡ Fun fact: From Central Thailand 
 
 <!---
 Thanakrit2/Thanakrit2 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
